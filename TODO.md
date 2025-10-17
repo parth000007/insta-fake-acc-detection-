@@ -1,0 +1,21 @@
+# TODO List for Instagram Fake Profile Detector
+
+- [x] Create requirements.txt with instaloader
+- [x] Create utils.py for data fetching
+- [x] Create checks.py with individual check functions
+- [x] Create detector.py with FakeProfileDetector class
+- [x] Create main.py CLI script
+- [x] Install dependencies
+- [x] Test the script with a sample username
+- [x] Add advanced dependencies (imagehash, nltk, networkx, pillow, requests)
+- [x] Enhance utils.py to fetch posts, followers, following, profile pic
+- [x] Add advanced check functions in checks.py (growth velocity, image hashing, NLP, etc.)
+- [x] Update detector.py to run advanced checks and categorize findings
+- [x] Enhance main.py to display detailed forensic analysis
+- [x] Install new dependencies
+- [x] Test enhanced script with sample username
+- [x] Handle potential rate limits and errors
+- [x] Add streamlit to requirements.txt
+- [x] Create app.py with Streamlit frontend
+- [x] Install streamlit dependency
+- [x] Test Streamlit app locally

@@ -1,0 +1,7 @@
+instaloader
+imagehash
+nltk
+networkx
+pillow
+requests
+streamlit
